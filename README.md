@@ -34,13 +34,12 @@
 1. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
 2. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
 3. ⭐ Starred [zendegani/XClipper](https://github.com/zendegani/XClipper)
-4. ⭐ Starred [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot)
 <!--RECENT_ACTIVITY:end-->
 
 ![snake gif](https://github.com/a-wakeel/a-wakeel/blob/output/github-contribution-grid-snake.svg#gh-dark-mode-only)
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 3rd, 2026, 10:27:51 PM (GMT)
+Last Updated: Friday, December 4th, 2026, 11:46:43 AM (GMT)
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
