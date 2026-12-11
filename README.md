@@ -31,15 +31,16 @@
 
 ## 🗣 My activity:
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
-2. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-3. ⭐ Starred [zendegani/XClipper](https://github.com/zendegani/XClipper)
+1. ⭐ Starred [gommzystudio/device-activity-tracker](https://github.com/gommzystudio/device-activity-tracker)
+2. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+3. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+4. ⭐ Starred [zendegani/XClipper](https://github.com/zendegani/XClipper)
 <!--RECENT_ACTIVITY:end-->
 
 ![snake gif](https://github.com/a-wakeel/a-wakeel/blob/output/github-contribution-grid-snake.svg#gh-dark-mode-only)
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Thursday, December 10th, 2026, 11:43:47 AM (GMT)
+Last Updated: Friday, December 11th, 2026, 12:27:33 PM (GMT)
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
