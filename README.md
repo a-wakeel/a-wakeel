@@ -31,16 +31,17 @@
 
 ## 🗣 My activity:
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [gommzystudio/device-activity-tracker](https://github.com/gommzystudio/device-activity-tracker)
-2. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
-3. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-4. ⭐ Starred [zendegani/XClipper](https://github.com/zendegani/XClipper)
+1. ⭐ Starred [colonelpanichacks/oui-spy-recon-app](https://github.com/colonelpanichacks/oui-spy-recon-app)
+2. ⭐ Starred [gommzystudio/device-activity-tracker](https://github.com/gommzystudio/device-activity-tracker)
+3. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
+4. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
+5. ⭐ Starred [zendegani/XClipper](https://github.com/zendegani/XClipper)
 <!--RECENT_ACTIVITY:end-->
 
 ![snake gif](https://github.com/a-wakeel/a-wakeel/blob/output/github-contribution-grid-snake.svg#gh-dark-mode-only)
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Friday, December 11th, 2026, 12:27:33 PM (GMT)
+Last Updated: Saturday, December 12th, 2026, 12:37:32 PM (GMT)
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
