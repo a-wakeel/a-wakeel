@@ -31,17 +31,17 @@
 
 ## 🗣 My activity:
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [colonelpanichacks/oui-spy-recon-app](https://github.com/colonelpanichacks/oui-spy-recon-app)
-2. ⭐ Starred [gommzystudio/device-activity-tracker](https://github.com/gommzystudio/device-activity-tracker)
-3. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
-4. ⭐ Starred [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-5. ⭐ Starred [zendegani/XClipper](https://github.com/zendegani/XClipper)
+1. ⭐ Starred [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
+2. ⭐ Starred [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable)
+3. ⭐ Starred [colonelpanichacks/oui-spy-recon-app](https://github.com/colonelpanichacks/oui-spy-recon-app)
+4. ⭐ Starred [gommzystudio/device-activity-tracker](https://github.com/gommzystudio/device-activity-tracker)
+5. ⭐ Starred [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
 <!--RECENT_ACTIVITY:end-->
 
 ![snake gif](https://github.com/a-wakeel/a-wakeel/blob/output/github-contribution-grid-snake.svg#gh-dark-mode-only)
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 14th, 2026, 11:11:19 AM (GMT)
+Last Updated: Tuesday, December 15th, 2026, 5:12:59 PM (GMT)
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
