@@ -31,17 +31,17 @@
 
 ## 🗣 My activity:
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [zWorldDz/hexbrainai](https://github.com/zWorldDz/hexbrainai)
-2. ⭐ Starred [anthropics/rattle](https://github.com/anthropics/rattle)
-3. ⭐ Starred [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
-4. ⭐ Starred [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable)
-5. ⭐ Starred [colonelpanichacks/oui-spy-recon-app](https://github.com/colonelpanichacks/oui-spy-recon-app)
+1. ⭐ Starred [withastro/astro](https://github.com/withastro/astro)
+2. ⭐ Starred [xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)
+3. ⭐ Starred [zWorldDz/hexbrainai](https://github.com/zWorldDz/hexbrainai)
+4. ⭐ Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+5. ⭐ Starred [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
 <!--RECENT_ACTIVITY:end-->
 
 ![snake gif](https://github.com/a-wakeel/a-wakeel/blob/output/github-contribution-grid-snake.svg#gh-dark-mode-only)
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, December 26th, 2026, 3:32:08 AM (GMT)
+Last Updated: Sunday, December 27th, 2026, 3:00:06 AM (GMT)
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ---
